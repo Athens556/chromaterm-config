@@ -19,7 +19,7 @@ If `~/.chromaterm.yml` exists, delete it: it is read before the `~/.config` path
 
 | Color | Matches |
 |---|---|
-| Orange on dark | Dates, times (to ns), datetimes, FIX `52=`/`60=` times, epoch s/ms/µs/ns |
+| Orange on dark | Dates, times (`1:00`, `11:00`, `9:05 PM`, to ns), datetimes, FIX `52=`/`60=` times, epoch s/ms/µs/ns |
 | Red bold | `35=3` Reject, `35=5` Logout, `35=j` BusinessReject, `35=9` CancelReject, `39=8`/`150=8` rejected, logout/disconnect, fatal/exception/critical/panic |
 | Orange | Reject reasons: `58`, `373`, `102`, `103`, `380` |
 | Cyan bold | `35=A` Logon, logon/logged on |
